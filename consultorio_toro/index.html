@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio fisioterapeutico Emmanuel Toro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Consultorio fisioterapeutico Emmanuel Toro</h1>
+    </header>
+    <main class="contenido-secuencial">
+        <form action="#" method="POST">            
+            <section class="seccion-formulario">
+                <h2>Información Personal</h2>               
+                <div class="grid-3-columnas">
+                    <div class="campo">
+                        <label>Nombre Completo</label>
+                        <input type="text" placeholder="Ingrese su nombre">
+                    </div>
+                    <div class="campo">
+                        <label>Número de Teléfono</label>
+                        <input type="tel" placeholder="Ingrese su número de contacto">
+                    </div>
+                    <div class="campo">
+                        <label>Tipo de documento</label>
+                        <input type="text" inputmode="numeric" pattern="[0-9]*" placeholder="Ingrese su tipo de documento">
+                    </div>
+                    <div class="campo">
+                        <label>Correo Electrónico</label>
+                        <input type="email" placeholder="Ingrese su correo electrónico">
+                    </div>
+                    <div class="campo">
+                        <label>Fecha de Nacimiento</label>
+                        <input type="text" placeholder="Ingrese su fecha de nacimiento">
+                    </div>
+                    <div class="campo">
+                        <label>Número de documento</label>
+                        <input type="number" placeholder="Ingrese su número de documento">
+                    </div>
+                    <div class="campo">
+                        <label>Motivo de la Consulta</label>
+                        <input type="text" placeholder="Describa brevemente el motivo">
+                    </div>
+                    <div class="campo">
+                        <label>Ocupación</label>
+                        <input type="text" placeholder="Ingrese su ocupación">
+                    </div>
+                    <div class="campo">
+                        <label>EPS</label>
+                        <input type="text" placeholder="Ingrese la EPS a la que pertenece">
+                    </div>
+                </div>
+                <div class="campo campo-escala">
+                    <label>Escala de dolor</label>
+                    <div class="escala-dolor-cuadros">
+                        <input type="radio" name="dolor" id="dolor1" value="1"><label for="dolor1">1</label>
+                        <input type="radio" name="dolor" id="dolor2" value="2"><label for="dolor2">2</label>
+                        <input type="radio" name="dolor" id="dolor3" value="3"><label for="dolor3">3</label>
+                        <input type="radio" name="dolor" id="dolor4" value="4"><label for="dolor4">4</label>
+                        <input type="radio" name="dolor" id="dolor5" value="5"><label for="dolor5">5</label>
+                        <input type="radio" name="dolor" id="dolor6" value="6"><label for="dolor6">6</label>
+                        <input type="radio" name="dolor" id="dolor7" value="7"><label for="dolor7">7</label>
+                        <input type="radio" name="dolor" id="dolor8" value="8"><label for="dolor8">8</label>
+                        <input type="radio" name="dolor" id="dolor9" value="9"><label for="dolor9">9</label>
+                        <input type="radio" name="dolor" id="dolor10" value="10"><label for="dolor10">10</label>
+                    </div>
+                </div>
+            </section>
+            <section class="seccion-formulario">
+                <h2>Información Adicional</h2>               
+                <div class="campo">
+                    <label>Estado de salud del paciente</label>
+                    <textarea placeholder="Ingrese el estado de salud en el que ingresó el paciente" rows="3"></textarea>
+                </div>
+                <div class="campo">
+                    <label>Fórmula Médica</label>
+                    <textarea placeholder="Ingrese la fórmula médica recetada al paciente" rows="3"></textarea>
+                </div>
+                <div class="campo">
+                    <label>Actividad Realizada en la Cita</label>
+                    <textarea placeholder="Describa todo lo realizado en la cita" rows="3"></textarea>
+                </div>
+            </section>
+            <section class="seccion-formulario historial-seccion">
+                <h2>Historial de Citas Previas</h2>
+                <div class="tarjeta-cita">
+                        <div class="info-cita">
+                            <div class="icono-calendario">📅</div>
+                            <p class="doctor">Cita con Dra. Nikol Ortiz</p>
+                            <p class="especialidad">Fisioterapia</p>
+                        </div>
+                        <div class="fecha-cita">
+                            15 de Julio, 2023 - 10:00 AM
+                        </div>
+                    </div>
+                    <div class="tarjeta-cita">
+                        <div class="info-cita">
+                            <div class="icono-calendario">📅</div>
+                            <p class="doctor">Cita con Dr. Juan López</p>
+                            <p class="especialidad">Rehabilitación</p>
+                        </div>
+                        <div class="fecha-cita">
+                            30 de Junio, 2023 - 2:00 PM
+                        </div>
+                    </div>
+                    <div class="tarjeta-cita">
+                        <div class="info-cita">
+                            <div class="icono-calendario">📅</div>
+                            <p class="doctor">Cita con Dr. Juan López</p>
+                            <p class="especialidad">Rehabilitación</p>
+                        </div>
+                        <div class="fecha-cita">
+                            15 de Junio, 2023 - 4:00 PM
+                        </div>
+                    </div>
+            </section>
+            <section class="seccion-formulario finalizar-registro">
+                <h2>Finalizar Registro</h2>
+                <p>¿Desea enviar el formulario?</p>
+                <div class="botones">
+                    <button type="button" class="btn-cancelar">Cancelar</button>
+                    <button type="button" class="btn-enviar">Enviar</button>
+                </div>
+            </section>
+        </form>
+    </main>
+</body>
+</html>
